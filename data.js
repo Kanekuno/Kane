@@ -1,0 +1,226 @@
+/*
+  ANIME DATA
+  ----------
+  To add an anime:
+  1. Put its poster in assets/posters/.
+  2. Copy one object below.
+  3. Give it a unique id and update the title, poster, rating, review, etc.
+  4. Save this file and refresh the page.
+
+  You can also use the website's "Edit Collection" button. Browser edits are
+  saved in localStorage, while this file remains the permanent sample data.
+*/
+
+window.DEFAULT_ANIME = [
+  {
+    id: "frieren",
+    title: "Frieren: Beyond Journey's End",
+    alternateTitle: "Sousou no Frieren",
+    poster: "assets/posters/frieren.svg",
+    rating: 9.6,
+    status: "Completed",
+    favorite: true,
+    year: 2023,
+    genres: ["Fantasy", "Adventure", "Drama"],
+    review: "A quiet, deeply human fantasy about memory, time, and the relationships we only understand after they have passed. Its patient pacing, expressive direction, and restrained emotional writing make even small moments feel important.",
+    recommended: true,
+    pros: ["Exceptional character writing", "Beautiful atmosphere", "Emotional without being manipulative"],
+    cons: ["The deliberate pace may feel slow at first"],
+    dateAdded: "2026-07-01"
+  },
+  {
+    id: "golden-kamuy",
+    title: "Golden Kamuy",
+    poster: "assets/posters/golden-kamuy.svg",
+    rating: 8.9,
+    status: "Completed",
+    favorite: true,
+    year: 2018,
+    genres: ["Adventure", "Historical", "Comedy"],
+    review: "A bizarre but confident mix of survival drama, treasure hunt, historical detail, and absurd comedy. The cast is memorable because almost everyone is dangerous, strange, and surprisingly sympathetic.",
+    recommended: true,
+    pros: ["Unpredictable story", "Fantastic ensemble cast", "Unique historical setting"],
+    cons: ["The tonal shifts can be extreme"],
+    dateAdded: "2026-06-24"
+  },
+  {
+    id: "fire-force",
+    title: "Fire Force",
+    poster: "assets/posters/fire-force.svg",
+    rating: 7.8,
+    status: "Completed",
+    favorite: false,
+    year: 2019,
+    genres: ["Action", "Supernatural", "Shounen"],
+    review: "Stylish action, excellent sound design, and a creative power system carry an uneven but entertaining story. At its best, the direction makes every impact feel enormous.",
+    recommended: true,
+    pros: ["Excellent sound design", "Strong visual identity", "Creative abilities"],
+    cons: ["Fan service interrupts serious scenes", "Some uneven pacing"],
+    dateAdded: "2026-05-15"
+  },
+  {
+    id: "fate-strange-fake",
+    title: "Fate/strange Fake",
+    poster: "assets/posters/fate-strange-fake.svg",
+    rating: 8.6,
+    status: "Watching",
+    favorite: false,
+    year: 2025,
+    genres: ["Action", "Fantasy", "Mystery"],
+    review: "A dense, energetic Holy Grail War with a huge cast and a constant sense that every faction is hiding something. The spectacle works because the political tension is just as interesting as the fights.",
+    recommended: true,
+    pros: ["Ambitious ensemble", "Strong mystery", "High production quality"],
+    cons: ["A lot of terminology and characters arrive quickly"],
+    dateAdded: "2026-07-08"
+  },
+  {
+    id: "one-piece",
+    title: "One Piece",
+    poster: "assets/posters/one-piece.svg",
+    rating: 9.2,
+    status: "Watching",
+    favorite: true,
+    year: 1999,
+    genres: ["Adventure", "Fantasy", "Shounen"],
+    review: "A massive adventure whose greatest strength is how carefully its world, themes, and emotional payoffs are connected. The pacing is inconsistent, but the best arcs earn their reputation.",
+    recommended: true,
+    pros: ["Incredible worldbuilding", "Huge emotional payoffs", "Iconic cast"],
+    cons: ["Very long", "Anime pacing can be slow"],
+    dateAdded: "2026-04-11"
+  },
+  {
+    id: "trigun-stampede",
+    title: "Trigun Stampede",
+    poster: "assets/posters/trigun-stampede.svg",
+    rating: 8.3,
+    status: "Completed",
+    favorite: false,
+    year: 2023,
+    genres: ["Sci-Fi", "Action", "Drama"],
+    review: "A bold reimagining with expressive 3D animation, kinetic action, and a compelling central conflict. It feels modern without losing the melancholy at the heart of Vash's story.",
+    recommended: true,
+    pros: ["Excellent CG animation", "Strong direction", "Emotional finale"],
+    cons: ["Moves quickly through some character beats"],
+    dateAdded: "2026-03-02"
+  },
+  {
+    id: "jujutsu-kaisen",
+    title: "Jujutsu Kaisen",
+    poster: "assets/posters/jujutsu-kaisen.svg",
+    rating: 8.7,
+    status: "Completed",
+    favorite: true,
+    year: 2020,
+    genres: ["Action", "Supernatural", "Shounen"],
+    review: "Sharp choreography, charismatic characters, and a flexible combat system make it easy to watch. Its darker arcs are strongest when the consequences feel permanent.",
+    recommended: true,
+    pros: ["Top-tier fight animation", "Memorable characters", "Flexible power system"],
+    cons: ["Some character development feels compressed"],
+    dateAdded: "2026-02-19"
+  },
+  {
+    id: "my-hero-academia",
+    title: "My Hero Academia",
+    poster: "assets/posters/my-hero-academia.svg",
+    rating: 7.6,
+    status: "Completed",
+    favorite: false,
+    year: 2016,
+    genres: ["Action", "School", "Superhero"],
+    review: "A sincere superhero story with excellent peaks and a likable central cast. The quality varies between arcs, but its best emotional moments still land.",
+    recommended: true,
+    pros: ["Strong emotional peaks", "Fun supporting cast", "Clear heroic themes"],
+    cons: ["Inconsistent pacing", "Some underused characters"],
+    dateAdded: "2026-01-30"
+  },
+  {
+    id: "attack-on-titan",
+    title: "Attack on Titan",
+    poster: "assets/posters/attack-on-titan.svg",
+    rating: 9.5,
+    status: "Completed",
+    favorite: true,
+    year: 2013,
+    genres: ["Action", "Drama", "Mystery"],
+    review: "A relentlessly escalating story that repeatedly recontextualizes its world without losing sight of its characters. Its tension, music, and long-term setup make it one of the most memorable modern anime.",
+    recommended: true,
+    pros: ["Outstanding long-term plotting", "Powerful soundtrack", "Constant tension"],
+    cons: ["The final stretch is intentionally divisive"],
+    dateAdded: "2025-12-20"
+  },
+  {
+    id: "to-your-eternity",
+    title: "To Your Eternity",
+    poster: "assets/posters/to-your-eternity.svg",
+    rating: 8.2,
+    status: "Completed",
+    favorite: false,
+    year: 2021,
+    genres: ["Drama", "Fantasy", "Supernatural"],
+    review: "A moving exploration of growth, grief, and what it means to become human. Its strongest arcs are devastating, although later sections do not always maintain the same intensity.",
+    recommended: true,
+    pros: ["Powerful premise", "Memorable early arcs", "Emotional character stories"],
+    cons: ["Uneven later pacing"],
+    dateAdded: "2025-11-07"
+  },
+  {
+    id: "vinland-saga",
+    title: "Vinland Saga",
+    poster: "assets/posters/vinland-saga.svg",
+    rating: 9.4,
+    status: "Completed",
+    favorite: true,
+    year: 2019,
+    genres: ["Historical", "Drama", "Action"],
+    review: "A mature character study about violence, purpose, and rebuilding a life after hatred. The second season's quieter direction makes its transformation feel earned rather than sudden.",
+    recommended: true,
+    pros: ["Exceptional character development", "Mature themes", "Beautifully directed"],
+    cons: ["Season two is intentionally slower"],
+    dateAdded: "2025-10-02"
+  },
+  {
+    id: "mob-psycho-100",
+    title: "Mob Psycho 100",
+    poster: "assets/posters/mob-psycho-100.svg",
+    rating: 9.1,
+    status: "Completed",
+    favorite: true,
+    year: 2016,
+    genres: ["Comedy", "Supernatural", "Coming-of-age"],
+    review: "A visually fearless coming-of-age story that values kindness and self-improvement more than raw power. It balances absurd comedy with genuine emotional intelligence.",
+    recommended: true,
+    pros: ["Inventive animation", "Excellent character growth", "Warm, funny writing"],
+    cons: ["The art style can take time to adjust to"],
+    dateAdded: "2025-09-12"
+  },
+  {
+    id: "chainsaw-man",
+    title: "Chainsaw Man",
+    poster: "assets/posters/chainsaw-man.svg",
+    rating: 8.5,
+    status: "Completed",
+    favorite: false,
+    year: 2022,
+    genres: ["Action", "Horror", "Drama"],
+    review: "Cinematic direction and grounded character acting give a strange, violent story a surprisingly intimate atmosphere. It feels more interested in loneliness and desire than simple spectacle.",
+    recommended: true,
+    pros: ["Cinematic presentation", "Strong character acting", "Distinct tone"],
+    cons: ["The first season ends before the story fully opens up"],
+    dateAdded: "2025-08-18"
+  },
+  {
+    id: "dandadan",
+    title: "Dandadan",
+    poster: "assets/posters/dandadan.svg",
+    rating: 8.8,
+    status: "Watching",
+    favorite: true,
+    year: 2024,
+    genres: ["Action", "Comedy", "Supernatural"],
+    review: "Fast, weird, and full of personality. Its strongest quality is how naturally it shifts from ridiculous supernatural comedy into sincere character moments.",
+    recommended: true,
+    pros: ["Energetic direction", "Excellent chemistry", "Creative supernatural ideas"],
+    cons: ["The humor will not work for everyone"],
+    dateAdded: "2026-07-10"
+  }
+];
